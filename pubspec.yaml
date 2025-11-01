@@ -3,8 +3,6 @@ description: Kesenek YoYo Video Player is a HLS(.m3u8) video player for flutter.
 version: 1.0.0
 homepage: https://github.com/kesenek/kesenek_yoyo_player
 repository: https://github.com/kesenek/kesenek_yoyo_player
-authors:
-  - Mehmet Kesenek <kesenek@example.com>
 
 environment:
   sdk: ">=3.0.0 <4.0.0"
