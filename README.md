@@ -293,6 +293,7 @@ This package is based on:
 - Original [yoyo_player](https://pub.dev/packages/yoyo_player) by Ko Htut
 - [lecle_yoyo_player](https://pub.dev/packages/lecle_yoyo_player) by Lecle Vietnam
 - **Updated and improved by Mehmet Kesenek** - Removed problematic dependencies, updated to modern Flutter/Dart versions, and improved stability
+- Dev [Mehmet Kesenek](https://kesenek.net) by kesenek
 
 ## License
 
